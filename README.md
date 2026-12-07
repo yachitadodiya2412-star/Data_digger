@@ -1,114 +1,79 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:005B9A,100:00D9FF&height=250&section=header&text=DATA%20DIGGER&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Discover%20Data%20%7C%20Explore%20Insights&descAlignY=60&descSize=18&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:090979,50:005B9A,100:00D9FF\&height=250\&section=header\&text=DATA%20DIGGER\&fontSize=65\&fontColor=ffffff\&fontAlignY=38\&desc=Discover%20Data%20%7C%20Explore%20Insights\&descAlignY=60\&descSize=18\&animation=fadeIn)" width="100%" alt="Data Digger Animated Banner"/>
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+Data+Digger!;Explore+the+Power+of+SQL;Manage+Data+with+MySQL;Turn+Data+Into+Insights](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+Data+Digger!;Explore+the+Power+of+SQL;Manage+Data+with+MySQL;Turn+Data+Into+Insights)!" alt="Typing Animation"/>
-
-\<br>
-
-\<img src="[https://img.shields.io/badge/PROJECT-DATA%20DIGGER-00D9FF?style=for-the-badge](https://img.shields.io/badge/PROJECT-DATA%20DIGGER-00D9FF?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/DATABASE-MySQL-orange?style=for-the-badge&logo=mysql](https://img.shields.io/badge/DATABASE-MySQL-orange?style=for-the-badge\&logo=mysql)"/>
-\<img src="[https://img.shields.io/badge/LANGUAGE-SQL-blue?style=for-the-badge](https://img.shields.io/badge/LANGUAGE-SQL-blue?style=for-the-badge)"/>
-
-\<br>\<br>
-
-**DIG DEEPER. DISCOVER MORE. ANALYZE SMARTER.**
-
-\</div>
-
----
-
-## 🌌 About Data Digger
-
-**Data Digger** is a SQL-based database management project developed using MySQL.
-
-The project focuses on storing, managing, updating, deleting, and analyzing data through SQL queries.
-
-It demonstrates practical database concepts using four different tables: Customers, Orders, Products, and OrderDetails.
-
-## 🎯 Project Objectives
-
-- Learn database creation and management.
-- Understand SQL commands.
-- Perform CRUD operations.
-- Manage customer and order information.
-- Organize product inventory.
-- Analyze data using aggregate functions.
-
----
-
-## 🗄️ Database Architecture
 
 \<div align="center">
 
-### DATA DIGGER DATABASE
+# 🔍 DATA DIGGER
+
+### ✨ Discover Data. Explore Insights. Master SQL. ✨
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+Data+Digger!;Explore+the+World+of+SQL;Learn+Database+Management;Turn+Data+Into+Insights](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+Data+Digger!;Explore+the+World+of+SQL;Learn+Database+Management;Turn+Data+Into+Insights)!" alt="Typing SVG" />
+
+\<br>
+
+\<img src="[https://img.shields.io/badge/Project-Data%20Digger-00D9FF?style=for-the-badge&logo=databricks&logoColor=white](https://img.shields.io/badge/Project-Data%20Digger-00D9FF?style=for-the-badge\&logo=databricks\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Language-SQL-blue?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/Language-SQL-blue?style=for-the-badge\&logo=mysql\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Database-MySQL-orange?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/Database-MySQL-orange?style=for-the-badge\&logo=mysql\&logoColor=white)" />
+
+\<br>\<br>
+
+**A SQL Database Management Project**
+
+*Digging deeper into data, one query at a time.*
 
 \</div>
 
-| Table           | Purpose                   |
-| :-------------- | :------------------------ |
-| 👤 Customers    | Customer details          |
-| 🛒 Orders       | Order information         |
-| 💻 Products     | Product and stock details |
-| 📦 OrderDetails | Order and product details |
-
-## ⚡ SQL Operations & Features
-
-\<details>
-\<summary>🔹 Database Management\</summary>
-
-- CREATE DATABASE
-- USE DATABASE
-- CREATE TABLE
-- DROP TABLE
-
-\</details>
-
-\<details>
-\<summary>🔹 CRUD Operations\</summary>
-
-- INSERT INTO
-- SELECT
-- UPDATE
-- DELETE
-
-\</details>
-
-\<details> \<summary>🔹 Data Filtering & Sorting\</summary>
-
-- WHERE
-- ORDER BY
-- BETWEEN
-- AND
-- LIMIT
-
-\</details>
-
-\<details> \<summary>🔹 Aggregate Functions\</summary>
-
-- MAX()
-- MIN()
-- AVG()
-- SUM()
-- COUNT()
-
-\</details>
-
-\<details> \<summary>🔹 Database Constraints\</summary>
-
-- PRIMARY KEY
-- FOREIGN KEY
-- AUTO_INCREMENT
-
-\</details>
-
 ---
+
+## 🌌 About The Project
+
+**Data Digger** is a SQL-based database management project designed to explore, organize, manage, and analyze structured data using MySQL.
+
+This project demonstrates how SQL queries can be used to manage customer information, track orders, maintain product details, and analyze sales-related data.
+
+## 🎯 Project Objectives
+
+- Understand database creation and management.
+- Perform CRUD operations using SQL.
+- Manage multiple relational tables.
+- Apply filtering and sorting techniques.
+- Use aggregate functions for data analysis.
+- Understand primary keys and foreign keys.
+
+## 🗂️ Database Structure
+
+The project contains four main tables:
+
+| Table Name      | Description                            |
+| --------------- | -------------------------------------- |
+| 👤 Customers    | Stores customer information            |
+| 🛒 Orders       | Stores customer order details          |
+| 💻 Products     | Stores product names, prices and stock |
+| 📦 OrderDetails | Stores product-wise order information  |
+
+## ⚡ SQL Concepts Used
+
+- `CREATE DATABASE`
+- `CREATE TABLE`
+- `INSERT INTO`
+- `SELECT`
+- `UPDATE`
+- `DELETE`
+- `WHERE`
+- `ORDER BY`
+- `BETWEEN`
+- `PRIMARY KEY`
+- `FOREIGN KEY`
+- `MAX()`
+- `MIN()`
+- `AVG()`
+- `SUM()`
+- `COUNT()`
+- `GROUP BY`
+- `LIMIT`
 
 ## 🛠️ Technologies Used
 
 \<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" width="75" alt="MySQL"/>
+\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" alt="MySQL" />
 
 **MySQL | SQL | Database Management**
 
@@ -116,71 +81,65 @@ It demonstrates practical database concepts using four different tables: Custome
 
 ## 🚀 How To Run This Project
 
-**Step 1:** Install MySQL or XAMPP.
+1. Install MySQL or XAMPP.
+2. Open MySQL Workbench or phpMyAdmin.
+3. Create a new SQL query.
+4. Copy the SQL code from this repository.
+5. Execute the queries.
+6. Explore the database tables and results.
 
-**Step 2:** Open MySQL Workbench or phpMyAdmin.
+## 📊 Project Highlights
 
-**Step 3:** Open the SQL file from this repository.
+✨ Customer data management
 
-**Step 4:** Copy and execute the SQL queries.
+✨ Order tracking system
 
-**Step 5:** Explore the database tables and query results.
+✨ Product inventory management
 
----
+✨ SQL data filtering and sorting
+
+✨ Aggregate functions for analysis
+
+✨ Relational database concepts
 
 ## 📁 Project Structure
 
 ```text
 DATA-DIGGER/
 │
-├── data digger(3).sql
+├── data digger.sql
 │
 └── README.md
 ```
 
-## 📊 Project Highlights
-
-- Customer information management.
-- Order data management.
-- Product inventory management.
-- Data filtering and sorting.
-- Sales-related calculations.
-- Database table creation.
-- SQL data manipulation.
-
 ## 🎓 Learning Outcomes
 
-By developing this project, I practiced:
+Through this project, I practiced:
 
 - Writing SQL queries.
-- Creating relational database tables.
-- Managing structured data.
-- Using primary and foreign keys.
-- Applying aggregate functions.
-- Understanding database management concepts.
+- Creating and managing relational databases.
+- Working with multiple tables.
+- Performing database operations.
+- Understanding data analysis fundamentals.
 
-## 🔮 Future Improvements
+## 🌟 Future Improvements
 
-- Implement SQL JOIN operations.
-- Create advanced sales reports.
-- Add more complex SQL queries.
-- Build interactive dashboards.
-- Develop a complete database application.
+- Add JOIN operations between all tables.
+- Create sales analysis reports.
+- Add advanced SQL queries.
+- Build interactive data visualizations.
+- Develop a complete database management application.
 
 ---
 
 \<div align="center">
 
-## 💙 THANK YOU FOR VISITING!
+### 💙 Thank You For Visiting Data Digger!
 
-**Keep Exploring. Keep Learning. Keep Digging.**
+**Keep Learning | Keep Exploring | Keep Digging**
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1000&color=00D9FF&center=true&vCenter=true&width=450&lines=Data+is+the+new+power!;Every+query+tells+a+story.;Happy+Coding](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=17\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=450\&lines=Data+is+the+new+power!;Every+query+tells+a+story.;Happy+Coding)!" alt="Footer Animation"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=00D9FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=00D9FF\&height=120\&section=footer)" width="100%" />
 
-\<br>
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:005B9A,100:090979&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,50:005B9A,100:090979\&height=120\&section=footer)" width="100%" alt="Animated Footer"/>
-
-⭐ **If you like this project, give it a Star!**
+⭐ If you like this project, consider giving it a star!
 
 \</div>
