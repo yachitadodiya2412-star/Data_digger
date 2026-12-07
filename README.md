@@ -1,97 +1,15 @@
-📌 About the Project
-Data Digger is a beginner-friendly MySQL project that demonstrates
-how to create and manage a small database for customers, orders,
-products, and order details.
+⛏️ DATA DIGGERUnearthing Insights & Mapping Relational Retail DataA comprehensive SQL relational database project demonstrating schema architecture, CRUD operations, data filtering, and business intelligence queries.📖 OverviewData Digger (data_digger) is a structured SQL database script engineered to manage core operations for a retail and electronics store. It models real-world relationships between customers, orders, products, and order line items, paired with analytical queries to extract actionable business metrics like total revenue and top-selling inventory.🗄️ Database Schema & ArchitectureThe database consists of four interconnected tables linked via primary and foreign key constraints:┌──────────────────┐       ┌──────────────────┐       ┌──────────────────┐       ┌──────────────────┐
+│    customers     │       │      orders      │       │   orderdetails   │       │     products     │
+├──────────────────┤       ├──────────────────┤       ├──────────────────┤       ├──────────────────┤
+│ PK customer_id   │◄──────│ FK customer_id   │       │ PK orderdetails_id│      │ PK products_id   │
+│    name          │       │ PK orderid       │◄──────│ FK orderid       │       │    name          │
+│    email         │       │    orderdate     │       │ FK products_id   │──────►│    price         │
+│    address       │       │    totalamount   │       │    Quantity      │       │    stock         │
+└──────────────────┘       └──────────────────┘       │    SubTotal      │       └──────────────────┘
+                                                      └──────────────────┘
+Table NamePurposePrimary KeyForeign KeyscustomersStores customer profiles, contact emails, and city addresses.customer_id—ordersTracks customer purchase headers, order dates, and total amounts.orderidcustomer_idproductsManages the electronics catalog, unit pricing, and available stock.products_id—orderdetailsLinks orders to specific products with quantities and line subtotals.orderdetails_idorderid, products_id✨ Key SQL Capabilities🏗️ Data Definition (DDL): Database initialization (CREATE DATABASE), table schema design (CREATE TABLE), AUTO_INCREMENT keys, PRIMARY KEY / FOREIGN KEY constraints, and safe table resets (DROP TABLE IF EXISTS).🔄 Data Manipulation (DML): Bulk sample record insertion (INSERT INTO), targeted record updates (UPDATE customer addresses & product prices), and conditional deletions (DELETE).🔍 Querying & Filtering (DQL): Precision lookups using SELECT, WHERE clauses, date comparisons (>=), range filtering (BETWEEN), and descending sorting (ORDER BY ... DESC).📊 Business Analytics & Aggregations:Order Metrics: Calculates highest (MAX), lowest (MIN), and average (AVG) order values.Price Range Analysis: Identifies the most and least expensive products in stock.Revenue Tracking: Computes overall store revenue using SUM(SubTotal).Top Performers: Ranks the Top 3 Best-Selling Products using GROUP BY, ORDER BY, and LIMIT 3.Sales Frequency: Counts total transactions per product using COUNT(*).🚀 Getting StartedSave the Banner: Save your generated banner image as banner.png in the root folder of your repository.Open your SQL Client: Launch MySQL Workbench, DBeaver, phpMyAdmin, or your terminal.Run the Script: Execute data digger.sql to build the schema, seed the data, and view the query outputs.# Run directly via MySQL Command Line
+mysql -u your_username -p < "data digger.sql"
+📂 Repository Structure├── banner.png          # Aesthetic project header banner
+├── data digger.sql     # Complete DDL, DML, and analytical SQL queries
+└── README.md           # Project documentation
 
-The SQL script creates the data_digger database, adds sample records,
-and performs common database operations such as inserting, viewing,
-updating, deleting, filtering, sorting, and summarizing data.
-🗂️ Database Structure
-The project contains four main tables:
-  Table                   Purpose                 Key information
-  customers             Stores customer         Customer ID, name,
-information             email, address
-
-  orders                Stores customer orders  Order ID, customer ID,
-date, total amount
-
-  products              Stores product          Product ID, name,
-information             price, stock
-orderdetails          Stores items included   Order detail ID, order
-in orders               ID, product ID,
-quantity, subtotal
-🧰 SQL Concepts Practised
-- Database creation: CREATE DATABASE, USE
-- Table creation: CREATE TABLE
-- Data insertion: INSERT INTO
-- Reading data: SELECT
-- Updating records: UPDATE
-- Deleting records: DELETE
-- Filtering: WHERE, comparison operators
-- Sorting: ORDER BY
-- Aggregate functions: MAX(), MIN(), AVG(), SUM(),
-  COUNT()
-- Grouping: GROUP BY
-- Limiting results: LIMIT
-- Table relationships: Primary keys and foreign keys
-⚙️ Requirements
-- MySQL Server
-- MySQL Workbench or another MySQL client
-🚀 How to Run
-1. Install and open MySQL Workbench.
-2. Connect to your MySQL server.
-3. Open the data digger.sql file.
-4. Review and correct the issues listed below before running the full
-   script.
-5. Execute the SQL statements.
-6. Refresh the Schemas panel and open data_digger to view the tables.
-⚠️ Checks Before Running
-A few column-name and statement mismatches in the supplied SQL script
-should be corrected:
-1. In orderdetails, the product column is declared as products_id,
-   but the foreign key refers to product_id. Use one consistent
-   column name and reference the actual products table column
-   (products_id).
-2. The INSERT INTO OrderDetails statement supplies four values, while
-   the table has five columns and orderdetails_id is required.
-   Include an ID value in each row and specify all five columns.
-3. The later SELECT statements use ProductID, while the table
-   defines products_id. Use the same column name consistently.
-4. The product price-range query needs a WHERE clause before
-   price BETWEEN 500 AND 2000.
-These corrections are noted so the README matches the supplied script
-without silently changing its contents.
-📊 Example Queries
--- View all customers
-SELECT * FROM customers;
-
--- Find orders for a customer
-SELECT * FROM orders
-WHERE customer_id = 113;
-
--- Display products from highest to lowest price
-SELECT * FROM products
-ORDER BY price DESC;
-
--- Calculate order amount statistics
-SELECT
-    MAX(totalamount) AS HighestOrderAmount,
-    MIN(totalamount) AS LowestOrderAmount,
-    AVG(totalamount) AS AverageOrderAmount
-FROM orders;
-
--- Calculate total revenue from order details
-SELECT SUM(subtotal) AS TotalRevenue
-FROM orderdetails;
-🎯 Learning Outcomes
-By completing this project, you can practise:
-- Designing a simple relational database.
-- Working with primary and foreign keys.
-- Managing records using SQL commands.
-- Retrieving specific information with filtering and sorting.
-- Summarizing data using aggregate functions.
-👩‍💻 Project Information
-Project name: Data Digger
-Database: MySQL
-File: data digger.sql
-Project type: SQL / Database Management Practice
